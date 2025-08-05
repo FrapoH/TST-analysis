@@ -1,2 +1,2 @@
-# TST-analysis
-meta analysis of songs
+# TST-playlist maker
+optimal TST aux battle playlist
